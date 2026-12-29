@@ -1,4 +1,4 @@
-#!/data1/wht/envs/math/bin/python
+#!/usr/bin/env python3
 r"""
 Deterministic, independent verification suite for Erdős Problem #273 results.
 Verifies:
