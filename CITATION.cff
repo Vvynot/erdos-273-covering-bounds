@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this covering system, directed-rounding impossibility certificates, or verifier, please cite them as below."
+type: software
+title: "Explicit Half-Problem Covering System and Unbounded-Smoothness Impossibility Theorems for Erdős Problem #273"
+authors:
+  - family-names: Wang
+    given-names: Haotian
+repository-code: "https://github.com/Vvynot/erdos-273-covering-bounds"
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+keywords:
+  - Erdos Problem 273
+  - covering systems
+  - distortion method
+  - directed rounding
+  - computational number theory

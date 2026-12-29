@@ -1,0 +1,22 @@
+name: Verify Covering System and Directed-Rounding Certificates
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify-gcc-and-clang:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile with GCC (-frounding-math -Wall -Wextra) and run all 5 deterministic suites
+        working-directory: scripts
+        run: |
+          g++ -O2 -frounding-math -Wall -Wextra -std=c++17 verify_cert.cpp -o verify_cert
+          python3 verify.py
+      - run: sha256sum -c SHA256SUMS
