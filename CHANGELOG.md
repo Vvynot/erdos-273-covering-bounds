@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.2] - 2026-12-30
+- Transferred repository from `Vvynot/erdos-273-covering-bounds` to `VyMath/erdos-273-covering-bounds` (GitHub permanently redirects the original URL; full commit and prior release history preserved unchanged).
+- Added `.zenodo.json` (`upload_type: "software"`, MIT license, scope boundaries, provenance, and AI-role disclosure) and updated `CITATION.cff` / `README.md` / `REPRODUCIBILITY.md` to canonical `VyMath` URLs for permanent Zenodo DOI archival.
+- Regenerated `SHA256SUMS`. No changes to Lean 4 proofs, C++ provers/verifiers, or mathematical theorems.
+
 ## [1.0.0] - 2026-12-29
 - Initial public archival release:
   - Explicit 360-modulus covering system for $S' \setminus \{2\}$ (`scripts/COMPLETE_SPRIME_NO2.txt`, `COMPLETE_SPRIME_NO2_PROOF.json`).

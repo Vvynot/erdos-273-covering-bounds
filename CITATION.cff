@@ -5,9 +5,9 @@ title: "Explicit Half-Problem Covering System and Unbounded-Smoothness Impossibi
 authors:
   - family-names: Wang
     given-names: Haotian
-repository-code: "https://github.com/Vvynot/erdos-273-covering-bounds"
-version: 1.0.1
-date-released: 2026-12-29
+repository-code: "https://github.com/VyMath/erdos-273-covering-bounds"
+version: 1.0.2
+date-released: 2026-12-30
 license: MIT
 keywords:
   - Erdos Problem 273
