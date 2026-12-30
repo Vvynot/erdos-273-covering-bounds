@@ -1,5 +1,7 @@
 # Explicit Half-Problem Covering System and Unbounded-Smoothness Impossibility Theorems for Erdős Problem #273
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25777486.svg)](https://doi.org/10.5281/zenodo.25777486)
+
 Erdős Problem #273 (`https://www.erdosproblems.com/273`; Erdős–Graham 1980, p. 24) asks whether there exists a finite covering system of $\mathbb{Z}$ whose distinct moduli are all of the form $p - 1$ for primes $p \ge 5$. The full problem remains **open**.
 
 This repository archives **five deterministically verified theorems** advancing both the constructive and impossibility sides (with strict IEEE-754 `FE_UPWARD` directed-rounding interval verification — no Lean 4 formalization yet):
