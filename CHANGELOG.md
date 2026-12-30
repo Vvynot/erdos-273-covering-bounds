@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.1.0] - 2026-12-30
+- Added explicit mathematical documentation in `RESULTS.md` and `.zenodo.json` explaining why a single `(p-1)/2` covering system does not directly yield the two modulus-disjoint coverings required for full Erdős Problem #273 (`M_360` collides with 9/10 of `C_0` and consumes 21/23 of `S' ∩ [2, 49]`).
+- Updated `AUTHORS.md` and metadata to transparently state AI-agent construction/verification/auditing under human project organization and maintenance (`Haotian Wang`), with no Lean 4 formalization and no external human mathematician peer review.
+
 ## [1.0.2] - 2026-12-30
 - Transferred repository from `Vvynot/erdos-273-covering-bounds` to `VyMath/erdos-273-covering-bounds` (GitHub permanently redirects the original URL; full commit and prior release history preserved unchanged).
 - Added `.zenodo.json` (`upload_type: "software"`, MIT license, scope boundaries, provenance, and AI-role disclosure) and updated `CITATION.cff` / `README.md` / `REPRODUCIBILITY.md` to canonical `VyMath` URLs for permanent Zenodo DOI archival.

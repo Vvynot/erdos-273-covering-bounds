@@ -8,7 +8,7 @@
       "name": "Wang, Haotian"
     }
   ],
-  "description": "Constructs an explicit 360-modulus covering system for S' \\ {2} resolving veljjanoski's half-problem for Erdos Problem #273, and proves three unconditional unbounded-smoothness (to infinity) impossibility density bounds ((p-1)/2 squarefree UB 0.976105, 3 not dividing p-1 UB 0.983553, 4 not dividing p-1 UB 0.766479; plus 5-smooth UB 0.938463) using strict IEEE-754 FE_UPWARD directed-rounding interval arithmetic, self-contained Taylor interval log/exp/pow, and Rosser-Schoenfeld Theorem 8 eq. (3.30) constant 1.04, paired with an independent Python covering verifier. Scope boundary: contains no Lean 4 formalization; the full Erdos Problem #273 remains open.",
+  "description": "AI-driven explicit 360-modulus covering system for S' \\ {2} resolving veljjanoski's half-problem for Erdos Problem #273, together with strict IEEE-754 FE_UPWARD directed-rounding interval-arithmetic impossibility density upper bounds to infinity ((p-1)/2 squarefree UB 0.976105, 3 not dividing p-1 UB 0.983553, 4 not dividing p-1 UB 0.766479; plus 5-smooth UB 0.938463; Rosser-Schoenfeld Thm 8 eq. 3.30 constant 1.04). v1.1.0 explicitly documents why a single (p-1)/2 cover does not directly yield two modulus-disjoint covers for p - 1 (M_360 collides with 9/10 of C_0 and consumes 21/23 of S' cap [2,49]) and aligns truthful AI-agent / human-maintainer disclosure. Contains no Lean 4 formalization and no external human mathematician peer review; full Erdos #273 remains open.",
   "keywords": [
     "Erdos Problem 273",
     "covering systems",
@@ -16,5 +16,5 @@
     "directed rounding",
     "computational number theory"
   ],
-  "notes": "Initial GitHub public disclosure (v1.0.0): 2026-12-29T17:30:21Z under Vvynot/erdos-273-covering-bounds; v1.0.1: 2026-12-29T17:30:46Z; transferred to VyMath/erdos-273-covering-bounds on 2026-12-30 with permanent GitHub redirects preserved. AI systems assisted with covering constructions, directed-rounding C++ hardening, verification scripts, and auditing under human direction; see AUTHORS.md."
+  "notes": "Initial GitHub public disclosure (v1.0.0): 2026-12-29T17:30:21Z under Vvynot/erdos-273-covering-bounds; v1.0.2: 2026-12-30T03:55:22Z under VyMath; v1.1.0 (2026-12-30): explicit parity/modulus-disjointness gap documentation and truthful AI-agent / human-maintainer disclosure."
 }

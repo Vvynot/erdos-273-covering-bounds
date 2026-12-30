@@ -31,3 +31,9 @@ Erdős Problem #273 (`https://www.erdosproblems.com/273`): Does there exist a fi
 
 ## Date of Public Disclosure
 - Initial public GitHub release (`v1.0.0`): **2026-12-29 UTC**.
+
+
+## Exact Mathematical Gap Between $S' \setminus \{2\}$ and Full Erdős #273 (`v1.1.0`)
+- Because every modulus $p - 1$ ($p \ge 5$ prime) is **even**, congruence classes modulo $p - 1$ never mix even and odd integers. Consequently, a covering system for Erdős Problem #273 is equivalent to **two covering systems of $\mathbb{Z}$ whose modulus sets in $S' = \{(p-1)/2 : p \ge 5\}$ are disjoint** (one scaled by 2 for even residues, one shifted and scaled by 2 for odd residues).
+- Our explicit 360-modulus cover $M_{360} \subset S' \setminus \{2\}$ (`COMPLETE_SPRIME_NO2.txt`, $\min m = 3$, $\max m = 7,736,040$, $\sum 1/m = 2.152647$) covers **only one parity** after doubling. It does **not** directly yield two modulus-disjoint covers: it collides with 9 of the 10 moduli of Selfridge's baseline cover $C_0$ and consumes 21 of the 23 moduli in $S' \cap [2, 49]$ (leaving only $\{2, 41\}$). Full Erdős Problem #273 therefore remains **open**.
+- **AI & Review Disclosure:** Construction search, strict IEEE-754 `FE_UPWARD` directed-rounding C++ implementation, Python verification, and gap auditing were primarily performed by AI agents under human project organization and maintenance (`Haotian Wang`); this archive contains **no Lean 4 formalization** and has undergone **no external human mathematician peer review**.
